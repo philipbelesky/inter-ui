@@ -43,7 +43,7 @@
   },
   "private": false,
   "devDependencies": {
-    "glyphhanger": "^5.0.0"
+    "glyphhanger": "^7.3.0"
   },
   "scripts": {
     "build-supersets": "npm run cleanup-subsets && npm run delete-supersets && npm run copy-supersets",
